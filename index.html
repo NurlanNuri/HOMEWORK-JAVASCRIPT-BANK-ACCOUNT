@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="h1">BANK ACCOUNT</h1>
+
+        <input type="number" id="amount" placeholder="Enter amount" min="0">
+
+        <div class="button-group">
+            <button class="btn" id="depositBtn">DEPOSIT</button>
+            <button class="btn" id="withdrawBtn">WITHDRAW</button>
+        </div>
+
+
+        <div class="card">
+            <button class="btn" id="balanceBtn">CURRENT BALANCE</button>
+            <p id="balanceDisplay"></p>
+        </div>
+
+        <div class="card">
+            <button class="btn" id="historyBtn">TRANSACTION HISTORY</button>
+            <ul id="transactionHistory"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

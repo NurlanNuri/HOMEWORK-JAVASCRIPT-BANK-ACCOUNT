@@ -1,0 +1,97 @@
+/* ===== General Styling ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: aqua;
+}
+
+
+
+.container {
+    background-color: white;
+    max-width: 400px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: auto;
+    margin-top: 100px;
+    padding-block: 30px;
+    padding-inline: 10px;
+    font-family: Arial, sans-serif;
+}
+
+
+.h1 {
+    margin-bottom: 20px;
+}
+
+#amount {
+    padding: 10px;
+    width: 200px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    color: white;
+    background-color: #3498db;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    min-width: 120px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.card {
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    min-height: 120px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#balanceDisplay {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+#transactionHistory {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 10px;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    border-radius: 5px;
+}
+
+#transactionHistory li {
+    font-size: 14px;
+    padding: 8px 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    background-color: #bdc3c7;
+    color: #2c3e50;
+}
